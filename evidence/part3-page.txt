@@ -1,0 +1,38 @@
+bytown-web2-20 | SUCCESS => {
+    "accept_ranges": "bytes",
+    "changed": false,
+    "connection": "close",
+    "content": "<h1>Bytown NetOps Web</h1>\n<p>Site: ott-dc1</p>\n<p>Seed: 20</p>\n<p>Served by: bytown-web2-20 (Debian 12.15)</p>\n",
+    "content_length": "112",
+    "content_type": "text/html",
+    "cookies": {},
+    "cookies_string": "",
+    "date": "Sat, 28 Nov 2026 22:18:09 GMT",
+    "elapsed": 0,
+    "etag": "\"6b0b529a-70\"",
+    "last_modified": "Sat, 28 Nov 2026 22:15:54 GMT",
+    "msg": "OK (112 bytes)",
+    "redirected": false,
+    "server": "nginx/1.22.1",
+    "status": 200,
+    "url": "http://localhost"
+}
+bytown-web1-20 | SUCCESS => {
+    "accept_ranges": "bytes",
+    "changed": false,
+    "connection": "close",
+    "content": "<h1>Bytown NetOps Web</h1>\n<p>Site: ott-dc1</p>\n<p>Seed: 20</p>\n<p>Served by: bytown-web1-20 (Debian 12.15)</p>\n",
+    "content_length": "112",
+    "content_type": "text/html",
+    "cookies": {},
+    "cookies_string": "",
+    "date": "Sat, 28 Nov 2026 22:18:09 GMT",
+    "elapsed": 0,
+    "etag": "\"6b0b529a-70\"",
+    "last_modified": "Sat, 28 Nov 2026 22:15:54 GMT",
+    "msg": "OK (112 bytes)",
+    "redirected": false,
+    "server": "nginx/1.22.1",
+    "status": 200,
+    "url": "http://localhost"
+}
