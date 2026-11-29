@@ -1,2 +1,3 @@
-Q1: It means if you run something over and over it will give the same result. After the first run puts the system in the correct state, a second run changes nothing. evidence/part3-run2.txt proves After the first run puts the system in the correct state, a second run changes nothing. evidence/part3-run2.txt proves it because recap showed changed=0.
+Q1: It means if you run something over and over it will give the same result. After the first run puts the system in the correct state, a second run changes nothing. evidence/part3-run2.txt proves it because the recap showed changed=0.
+Q2: Because the containers did not have python and ansible ping requires it. The raw module just runs a shell command without python, so we used it to install python3 first.
 Q3: A handler only runs when a task notifies them of report changes. In the second run the template task found index.html the same so it didnt trigger a handler.
